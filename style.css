@@ -1,52 +1,159 @@
 
 body{
-    background-color:#F3F4F4;
-    font-family:sans-serif;
+    background-color:rgb(226, 241, 255);
+    font-family: sans-serif;
+    word-spacing: 2px;
+    font-size: 19px;
+   
+    margin: 0;
+}
 
+.main{
+    display: flex;
+    height: 100vh;
+    overflow: hidden;
 }
-img{
-    height: 285px;
-    width: 280px;
-    border-radius: 50%;
+.sidebar{
+    width: 350px;
+    margin: 50px;
 }
-h2{
-    background-color:paleturquoise;
-    padding:6px;
-    margin:15px;
+
+.right-side{
+     border-left: 1px solid black;
+     flex: 1;
+     overflow-y: auto;
+    
 }
-h1,h2,h3{
-    color:#6367FF ;
+
+Education{
+    margin: 100px;
 }
-h1{
-    text-align: center;
+/* navigation bar */
+.navbar{
+    display: flex;
+    gap: 10px;
+}
+#menu{
+    display: flex;
+    flex-direction: column;
+}
+#menu-btn{
+    display: none;
 }
 a{
 text-decoration: none;
-color: peru;
+color: rgb(8, 26, 129);
 margin: 10px;
+font-weight: bolder;
 }
 a:hover{
-    color: red;
+    color:rgb(17, 17, 253) ;
 }
 ul{
     list-style-type: none;
+    padding-left: 0;  
 }
 ol{
     list-style-type: none;
+    padding-left: 0;
 }
 
-.navbar{
-    display: flex;
-    justify-content: flex-end;
-    gap: 10px;
-}
-
+/* hero-section */
 .hero-container{
-    display: flex;
-    justify-content: center;
-    gap: 50px;
-    margin: 40px 50px;   
+    
 }
+/* 
+#demo span.space{
+   width:0.3em ;
+}
+#demo span{
+    display: inline-block;
+    opacity: 0;
+    transform: translateY(20px);
+    animation:drop 0.5s forwards ;
+}
+@keyframes drop{
+    to{
+        opacity: 1;transform: translateY(0);}
+} */
+
+/* about-section */
+.about-section{
+    padding:6px;
+    margin:50px;
+}
+h1,h2,h3{
+    color:rgb(5, 5, 77);
+}
+
+
+/* resume-section */
+.resume-section{
+display: flex;
+flex-direction: row;
+gap: 40px;
+margin-left: 55px;
+}
+
+
+/* footer */
+footer{
+background-color:burlywood;
+width:100%;
+padding: 10px;
+}
+
+.education-card{
+display: flex;
+gap:30px;
+background-color: rgb(197, 222, 247);
+border: 1px solid blue;
+border-radius: 8px;
+padding: 25px;
+box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+ margin-right: 30px;
+}
+
+.card-year h5 {
+   
+    white-space: nowrap; 
+    min-width: 100px;
+}
+.skill-pill {
+    background-color: #f4f7f6;
+    color: #021827;
+    padding: 6px 15px;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    font-weight: bold;
+    border: 1px solid #2980b9;
+    cursor: default; /* Shows it's not clickable */
+}
+
+.skill-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 10px;
+}
+.education-two{
+    margin-top:40px ;
+}
+.contact{
+    padding-top: 30px;
+}
+
+a i{
+    color: purple;
+    padding-top:30px;
+   font-size: 1.5rem;
+   padding-top: 40px;
+}
+
+.card-header h4{
+    color:rgb(5, 5, 77);
+}
+
 
 @media(max-width:768px){
     .navbar{
@@ -57,12 +164,9 @@ ol{
 .navbar a{
     margin: 10px o;
 }
-
-
-
-
-    
-
+.education, .experience {
+    flex-basis: 100%
+}
 
 .hero-container{
     flex-direction: column-reverse;

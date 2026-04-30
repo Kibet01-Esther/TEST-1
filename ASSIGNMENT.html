@@ -1,63 +1,132 @@
-<!DOCTYP html>
+<!DOCTYPE html>
 <html>
+
 <head>
- <title>my first website </title>
- <link rel="stylesheet" href="style.css">
- <meta name="viewport" content="width=device-width,initial-scale=1.0">
+  <title>my first website </title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
 </head>
- <body>
 
+<body>
+  <div class="main">
 
-<nav>
-    <div class="navbar">
-    <a href="#">About me</a>
-    <a href="#">Education</a>
-    <a href="#">Experience</a>
-    <a href="#">Contact me</a>
+    <div class="sidebar">
+
+      <!-- hero-section -->
+      <div class="hero-container">
+        <div class="hero-text">
+          <h1 id="demo">Esther Kibet </h1>
+          <p>I am a student at TUM pursuing bachelors in ICT.I am passionate about software development.</p1>
+        </div>
+      </div>
+
+      <!-- navigation bar -->
+      <nav>
+        <div class="navbar">
+          <button id="menu-btn">&#9776</button>
+          <div id="menu">
+            <a href="#">About me</a>
+            <a href="#">Education</a>
+            <a href="#">Experience</a>
+          </div>
+        </div>
+      </nav>
+
+      <!-- contact-section -->
+      <div class="contact-section">
+        <div class="social media">
+          <a href="https://www.instagram.com/estherkibet?igsh=MWN4OW9xNWFldmY1aQ=="><i
+              class="fa-brands fa-instagram"></i></a>
+          <a href="https://www.facebook.com/share/182iRt4ATr/"><i class="fa-brands fa-facebook"></i></a>
+          <a href="https://github.com/Kibet01-Esther"><i class="fa-brands fa-github"></i></a>
+        </div>
+
+        <div class="contact">
+          <h3>Contact me</h3>
+          <p>Email:estherkibet61@gmail.com | Phone 0794547387</p>
+        </div>
+      </div>
     </div>
-</nav>
 
+    <div class="right-side">
+      <!-- about-section -->
+      <div class="about-section">
+        <h2>More about me</h2>
+        <p> I am a third year student at TUM passionate about software development and looking forward to learn more and
+          develop websites.I am a tech-driven individual passionate about the intersection of data and development.I am
+          expanding my skills in front-end technologies to build end-to-end digital experiences. </p>
+      </div>
 
-<div class="hero-container">
- <div class="hero-text">
- <h1>My name is Esther Kibet</h1>
- <p>I`m a student at TUM pursuing bachelors in ICT.I`m passionate about software development.</p1>
- </div>
-  <img src="esther.jpeg" alt="esther`s photo">  
-</div>
+      <!-- resume-section -->
+      <div class="resume-section">
+        <div class="education">
+          <h2>Education</h2>
+          <ol>
+            <div class="education-card">
+              <!-- The Left Side: Year -->
+              <div class="card-year">
+                <h5>2023- 2027</h5>
+              </div>
 
+              <!-- The Right Side: Details & Skills -->
+              <div class="card-content">
+                <div class="card-header">
+                  <h4>Bachelors in Information Technology</h4>
+                  <p class="institution">Technical University of Mombasa (TUM)</p>
+                  <p class="description">
+                    Focused on software engineering principles, network infrastructure, and database management.
+                    Developed a strong foundation in algorithmic thinking and full-stack development through
+                    rigorous academic projects and collaborative lab work.
+                  </p>
+                </div>
 
-<div class="about-section"></div>
- <h2>More about me</h2>
-<p>I am a third year student at TUM passionate about software development and looking forward to learn more and develop websites.Apart from classwork i love to read books.</p>
-</div>
+                <!-- The Skills Section -->
+                <div class="skill-tags">
+                  <span class="skill-pill">Software Architecture</span>
+                  <span class="skill-pill">Network Security</span>
+                  <span class="skill-pill">Database Administration</span>
+                  <span class="skill-pill">Object-Oriented Programming</span>
+                </div>
+              </div>
+            </div>
 
+             <div class="education-two">
+                   <div class="education-card">
+              <!-- The Left Side: Year -->
+              <div class="card-year">
+                <h5>March-May 2026</h5>
+              </div>
 
-<div class="resume-section">
- <h2>Education</h2>
-  <ul>
-  <li>Student at TUM</li>
-  <li>Code with Sherry Web Development Bootcamp</li>
-  </ul>
- <h2>Experience</h2>
-  <ol>
-  <li>Third year student at TUM</li>
-  <li>Student,code with Sherry
-  </li>
-  </ol>
-</div>
+              <!-- The Right Side: Details & Skills -->
+              
+              <div class="card-content">
+                <div class="card-header">
+                  <h4>Certificate in Front-end Development</h4>
+                  <p class="institution">Code With Sherry </p>
+                  <p class="description">
+                    Focused on software engineering principles, network infrastructure, and database management.
+                    Developed a strong foundation in algorithmic thinking and full-stack development through
+                    rigorous academic projects and collaborative lab work.
+                  </p>
+                </div>
 
+                <!-- The Skills Section -->
+                <div class="skill-tags">
+                  <span class="skill-pill">HTML</span>
+                  <span class="skill-pill">CSS</span>
+                  <span class="skill-pill">JavaScript</span>
+                  <span class="skill-pill">Tailwind CSS</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
 
-<div class="contact-section">
-<h3>Contact me</h3>
-<p>Email:estherkibet61@gmail.com |  Phone 0794547387</p>
-</div>
+      </div>
 
-<div class="social media">
-<a href="https://www.instagram.com/estherkibet?igsh=MWN4OW9xNWFldmY1aQ==">Instagram</a>
-<a href="https://www.facebook.com/share/182iRt4ATr/">Facebook</a>
-<a href="https://github.com/Kibet01-Esther">github</a>
-</div>
-
+    </div>
+    <script src="script.js"></script>
 </body>
+
 </html>
